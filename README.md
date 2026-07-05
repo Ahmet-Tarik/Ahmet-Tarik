@@ -70,8 +70,7 @@ Goal       : Build practical projects and become internship/job ready
 
 <pre>
 GitHub   : github.com/Ahmet-Tarik
-LinkedIn : Add your LinkedIn link here
-Email    : Add your email if you want
+LinkedIn : https://www.linkedin.com/in/ahmet-tar%C4%B1k-sevin%C3%A7-889746253/
 </pre>
 
 ---
