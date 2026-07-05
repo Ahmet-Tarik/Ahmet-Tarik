@@ -1,16 +1,81 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Ahmet Tarık 👋</h1>
 
-<!--
-**Ahmet-Tarik/Ahmet-Tarik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Software Engineering Student | Python & JavaScript Developer | AI & Full-Stack Projects
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+<pre>
+Name       : Ahmet Tarık Sevinç
+Education  : Software Engineering
+Focus      : AI applications, backend development, full-stack projects
+Currently  : Building AI-powered study tools and local LLM applications
+</pre>
+
+---
+
+## Tech Stack
+
+### Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp" />
+</p>
+
+### Frameworks & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,fastapi,sqlite,git,github,vscode" />
+</p>
+
+---
+
+## Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [AI Study Assistant Frontend](https://github.com/Ahmet-Tarik/ai-study-assistant-frontend) | React frontend for notes, PDF uploads, folders, AI chat, summaries and quizzes | React, Vite, JavaScript |
+| [AI Study Assistant Backend](https://github.com/Ahmet-Tarik/ai-study-assistant-backend) | FastAPI backend with SQLite, PDF text extraction, folders, contextual AI chat and Ollama support | Python, FastAPI, SQLite, Ollama |
+| [DeepSeek R1 Chat Interface](https://github.com/Ahmet-Tarik/DeepSeek-R1-7B) | Desktop chat app for running DeepSeek R1 locally with Ollama and PyQt5 | Python, PyQt5, Ollama |
+
+---
+
+## Currently Working On
+
+<pre>
+Learning   : Full-stack development, AI tools, backend APIs
+Building   : AI Study Assistant and local LLM desktop apps
+Improving  : React, FastAPI, Python, GitHub portfolio
+Goal       : Build practical projects and become internship/job ready
+</pre>
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ahmet-Tarik&show_icons=true&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmet-Tarik&theme=dark" />
+</p>
+
+---
+
+## Contact
+
+<pre>
+GitHub   : github.com/Ahmet-Tarik
+LinkedIn : Add your LinkedIn link here
+Email    : Add your email if you want
+</pre>
+
+---
+
+<p align="center">
+  Building projects, learning every day, and improving one commit at a time.
+</p>
