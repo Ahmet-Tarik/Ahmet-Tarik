@@ -40,6 +40,7 @@ Currently  : Building AI-powered study tools and local LLM applications
 | [AI Study Assistant Frontend](https://github.com/Ahmet-Tarik/ai-study-assistant-frontend) | React frontend for notes, PDF uploads, folders, AI chat, summaries and quizzes | React, Vite, JavaScript |
 | [AI Study Assistant Backend](https://github.com/Ahmet-Tarik/ai-study-assistant-backend) | FastAPI backend with SQLite, PDF text extraction, folders, contextual AI chat and Ollama support | Python, FastAPI, SQLite, Ollama |
 | [DeepSeek R1 Chat Interface](https://github.com/Ahmet-Tarik/DeepSeek-R1-7B) | Desktop chat app for running DeepSeek R1 locally with Ollama and PyQt5 | Python, PyQt5, Ollama |
+| [AI Job Search Autopilot](https://github.com/Ahmet-Tarik/ai-job-search-autopilot)|AI Job Search Autopilot|
 
 ---
 
