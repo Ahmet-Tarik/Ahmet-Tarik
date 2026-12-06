@@ -57,6 +57,12 @@ Building fast native utilities, end-to-end encrypted local tools, and full-stack
 | [**SchoolManagementSQLApp**](https://github.com/Ahmet-Tarik/SchoolManagementSQLApp) | Console application for managing student records backed by a relational SQL database. | `C#` `SQL` `.NET` |
 | [**CrudAPP**](https://github.com/Ahmet-Tarik/CrudAPP) | Modular C# console CRUD application for managing students, teachers, and class assignments. | `C#` `.NET` |
 
+### Open-Source & Team Contributions
+
+| Repository | Contributions |
+| --- | --- |
+| [**ArtemiiFedorov1984/warranty-guard**](https://github.com/ArtemiiFedorov1984/warranty-guard) | Implemented SQLite schema & database helpers ([PR #1](https://github.com/ArtemiiFedorov1984/warranty-guard/pull/1)) and purchase backend validation & error handling ([PR #5](https://github.com/ArtemiiFedorov1984/warranty-guard/pull/5)). |
+
 ---
 
 ## Tech Stack
