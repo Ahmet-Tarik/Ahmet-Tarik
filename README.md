@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/ascii-hero.gif" width="100%" alt="Ahmet Tarık Sevinç — 3D Shaded ASCII Banner" />
+<img src="./assets/hero-ascii.svg" width="100%" alt="Ahmet Tarık Sevinç — Animated ASCII Terminal Banner" />
 
 <p>
   <a href="https://www.linkedin.com/in/ahmet-tar%C4%B1k-sevin%C3%A7-889746253/">
@@ -18,7 +18,19 @@
 
 ---
 
-## Projects
+## `01 // neofetch`
+
+<div align="center">
+  <img src="./assets/terminal-about.svg" width="100%" alt="Neofetch ASCII About Card" />
+</div>
+
+---
+
+## `02 // projects`
+
+<div align="center">
+  <img src="./assets/beam-ascii.svg" width="100%" alt="Animated ASCII Encrypted Data Stream" />
+</div>
 
 ### Native Apps & Systems
 
@@ -52,13 +64,21 @@
 
 ---
 
-## Tech Stack
+## `03 // tech-stack`
 
 <div align="center">
+
+```text
+┌───────────────────────────── LANGUAGES ─────────────────────────────┐
+```
 
 <p>
   <img src="https://skillicons.dev/icons?i=swift,kotlin,python,ts,js,cs,cpp,html,css&perline=9" alt="Languages" />
 </p>
+
+```text
+├──────────────────────── FRAMEWORKS & TOOLS ─────────────────────────┤
+```
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,vite,fastapi,androidstudio,sqlite,git,github,vscode&perline=8" alt="Frameworks and Tools" />
@@ -68,9 +88,13 @@
 
 ---
 
-## GitHub Activity
+## `04 // github-activity`
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahmet-Tarik&show_icons=true&hide_border=true&bg_color=00000000&title_color=60A5FA&icon_color=2DD4BF&text_color=94A3B8" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmet-Tarik&hide_border=true&background=00000000&ring=60A5FA&fire=2DD4BF&currStreakLabel=60A5FA&sideLabels=94A3B8&dates=64748B&currStreakNum=94A3B8&sideNums=94A3B8" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="./assets/wave-ascii.svg" width="100%" alt="Animated ASCII Wave Divider" />
 </div>
