@@ -2,7 +2,7 @@
 
 # Hi, I'm Ahmet Tarık Sevinç 👋
 
-**Software Engineering Student • Cross-Platform Native, Backend & Local AI Developer**
+**Software Engineering Student • macOS, Android, Backend & Local AI Developer**
 
 Building fast native utilities, end-to-end encrypted local tools, and full-stack AI applications.
 
@@ -24,21 +24,38 @@ Building fast native utilities, end-to-end encrypted local tools, and full-stack
 
 ## About Me
 
-- 🎓 **Software Engineering** student focused on practical software that solves everyday problems.
-- 🛠️ I build **macOS & Android native apps**, **Python/FastAPI backends**, and **local LLM applications**.
-- 🔒 Interested in **local-first architecture**, **end-to-end encryption**, and clean user experience.
-- 🎯 Open to **software engineering internships** and collaborative open-source projects.
+- 🎓 **Software Engineering** student focused on building practical, reliable software for everyday workflows.
+- 🛠️ I develop **native macOS & Android apps**, **Python/FastAPI backends**, and **local-first AI tools**.
+- 🔒 Interested in **end-to-end encryption**, **local networking**, and clean, responsive UI design.
+- 🎯 Open to **software engineering internships** and collaborative open-source work.
 
 ---
 
-## Featured Projects
+## All Projects
 
-| Project | What It Does | Tech Stack |
+### Native Apps & Systems
+
+| Project | Description | Tech Stack |
 | --- | --- | --- |
-| [**BeamDrop**](https://github.com/Ahmet-Tarik/beamdrop) | Encrypted AirDrop-style file & clipboard transfer between **macOS, Android, and browsers** with 6-way parallel LAN streaming, mDNS discovery, and optional remote tunneling. | `Swift` `SwiftUI` `Kotlin` `Jetpack Compose` `AES-256-GCM` |
-| [**AI Study Assistant**](https://github.com/Ahmet-Tarik/ai-study-assistant-frontend) ([Backend](https://github.com/Ahmet-Tarik/ai-study-assistant-backend)) | Full-stack study workspace for notes, folders, PDF text extraction, contextual AI chat, summaries, and quizzes with local Ollama support. | `React` `Vite` `Python` `FastAPI` `SQLite` `Ollama` |
-| [**DeepSeek R1 Chat Interface**](https://github.com/Ahmet-Tarik/DeepSeek-R1-7B) | Native desktop chat client for running DeepSeek R1 models privately and offline via Ollama. | `Python` `PyQt5` `Ollama` |
-| [**AI Job Search Autopilot**](https://github.com/Ahmet-Tarik/ai-job-search-autopilot) | Automated job search assistant to discover, filter, and organize relevant engineering opportunities. | `Python` `AI Automation` |
+| [**BeamDrop**](https://github.com/Ahmet-Tarik/beamdrop) | Encrypted AirDrop-style file & clipboard transfer across **macOS, Android, and browsers** with 6-way parallel LAN streaming, mDNS discovery, private media previews, and optional remote tunneling. | `Swift` `SwiftUI` `Kotlin` `Jetpack Compose` `AES-256-GCM` |
+| [**Kadraj**](https://github.com/Ahmet-Tarik/kadraj) | macOS menu bar toolkit for region/window/scrolling screen capture, annotation & sensitive-area blur editing, MP4/GIF recording, and Apple Vision OCR & QR recognition. | `Swift` `AppKit` `Apple Vision` `macOS` |
+| [**JARVIS**](https://github.com/Ahmet-Tarik/jarvis) | macOS menu bar personal assistant for chat, reminders, follow-ups, verified workspace memory, read-only IMAP browsing, and approval-gated actions. | `Swift` `Python` `TypeScript` `macOS` |
+
+### AI & Full-Stack Projects
+
+| Project | Description | Tech Stack |
+| --- | --- | --- |
+| [**AI Study Assistant — Frontend**](https://github.com/Ahmet-Tarik/ai-study-assistant-frontend) | React + Vite study workspace for notes, PDF uploads, drag-and-drop folder organization, contextual AI chat, summaries, and quizzes. | `React` `Vite` `JavaScript` |
+| [**AI Study Assistant — Backend**](https://github.com/Ahmet-Tarik/ai-study-assistant-backend) | FastAPI backend powering note storage, PDF text extraction, folder management, contextual chat, summaries, quizzes, and local Ollama integration. | `Python` `FastAPI` `SQLite` `Ollama` |
+| [**AI Job Search Autopilot**](https://github.com/Ahmet-Tarik/ai-job-search-autopilot) | Human-in-the-loop job-search automation combining local LLM screening, evidence-checked rules, ranking, drafting, and Telegram approvals. | `Python` `Local LLM` `Telegram` |
+| [**DeepSeek R1 Chat Interface**](https://github.com/Ahmet-Tarik/DeepSeek-R1-7B) | Native desktop chat interface for running DeepSeek R1 models privately and offline via Ollama. | `Python` `PyQt5` `Ollama` |
+
+### C# & SQL Projects
+
+| Project | Description | Tech Stack |
+| --- | --- | --- |
+| [**SchoolManagementSQLApp**](https://github.com/Ahmet-Tarik/SchoolManagementSQLApp) | Console application for managing student records backed by a relational SQL database. | `C#` `SQL` `.NET` |
+| [**CrudAPP**](https://github.com/Ahmet-Tarik/CrudAPP) | Modular C# console CRUD application for managing students, teachers, and class assignments. | `C#` `.NET` |
 
 ---
 
@@ -49,7 +66,7 @@ Building fast native utilities, end-to-end encrypted local tools, and full-stack
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=swift,kotlin,python,js,cpp,html,css&perline=7" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=swift,kotlin,python,ts,js,cs,cpp,html,css&perline=9" alt="Languages" />
 </p>
 
 **Frameworks & Tools**
@@ -64,9 +81,9 @@ Building fast native utilities, end-to-end encrypted local tools, and full-stack
 
 ## Currently Focused On
 
-- **Shipping polished cross-platform apps** — refining native macOS/Android networking, security, and UI craft in [BeamDrop](https://github.com/Ahmet-Tarik/beamdrop).
-- **Backend & Local AI systems** — building fast APIs with FastAPI and privacy-first local LLM workflows.
-- **Engineering fundamentals** — clean architecture, automated testing, and reliable developer tooling.
+- **Cross-platform native tools** — improving local networking, security, and UI craft across macOS and Android.
+- **Backend & Local AI workflows** — building fast FastAPI services and privacy-first offline LLM applications.
+- **Software engineering fundamentals** — clean architecture, automated testing, and reliable release engineering.
 
 ---
 
