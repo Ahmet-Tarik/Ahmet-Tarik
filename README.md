@@ -1,10 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ahmet Tarık Sevinç 👋
-
-**Software Engineering Student • macOS, Android, Backend & Local AI Developer**
-
-Building fast native utilities, end-to-end encrypted local tools, and full-stack AI applications.
+<img src="./assets/hero-ascii.svg" width="100%" alt="Ahmet Tarık Sevinç — Animated ASCII Terminal Banner" />
 
 <p>
   <a href="https://www.linkedin.com/in/ahmet-tar%C4%B1k-sevin%C3%A7-889746253/">
@@ -22,16 +18,19 @@ Building fast native utilities, end-to-end encrypted local tools, and full-stack
 
 ---
 
-## About Me
+## `01 // neofetch`
 
-- 🎓 **Software Engineering** student focused on building practical, reliable software for everyday workflows.
-- 🛠️ I develop **native macOS & Android apps**, **Python/FastAPI backends**, and **local-first AI tools**.
-- 🔒 Interested in **end-to-end encryption**, **local networking**, and clean, responsive UI design.
-- 🎯 Open to **software engineering internships** and collaborative open-source work.
+<div align="center">
+  <img src="./assets/terminal-about.svg" width="100%" alt="Neofetch ASCII About Card" />
+</div>
 
 ---
 
-## All Projects
+## `02 // projects`
+
+<div align="center">
+  <img src="./assets/beam-ascii.svg" width="100%" alt="Animated ASCII Encrypted Data Stream" />
+</div>
 
 ### Native Apps & Systems
 
@@ -65,17 +64,21 @@ Building fast native utilities, end-to-end encrypted local tools, and full-stack
 
 ---
 
-## Tech Stack
+## `03 // tech-stack`
 
 <div align="center">
 
-**Languages**
+```text
+┌───────────────────────────── LANGUAGES ─────────────────────────────┐
+```
 
 <p>
   <img src="https://skillicons.dev/icons?i=swift,kotlin,python,ts,js,cs,cpp,html,css&perline=9" alt="Languages" />
 </p>
 
-**Frameworks & Tools**
+```text
+├──────────────────────── FRAMEWORKS & TOOLS ─────────────────────────┤
+```
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,vite,fastapi,androidstudio,sqlite,git,github,vscode&perline=8" alt="Frameworks and Tools" />
@@ -85,23 +88,13 @@ Building fast native utilities, end-to-end encrypted local tools, and full-stack
 
 ---
 
-## Currently Focused On
-
-- **Cross-platform native tools** — improving local networking, security, and UI craft across macOS and Android.
-- **Backend & Local AI workflows** — building fast FastAPI services and privacy-first offline LLM applications.
-- **Software engineering fundamentals** — clean architecture, automated testing, and reliable release engineering.
-
----
-
-## GitHub Activity
+## `04 // github-activity`
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ahmet-Tarik&show_icons=true&hide_border=true&bg_color=00000000&title_color=60A5FA&icon_color=2DD4BF&text_color=94A3B8" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmet-Tarik&hide_border=true&background=00000000&ring=60A5FA&fire=2DD4BF&currStreakLabel=60A5FA&sideLabels=94A3B8&dates=64748B&currStreakNum=94A3B8&sideNums=94A3B8" alt="GitHub Streak" />
 </div>
 
----
-
-<p align="center">
-  <sub>Shipping practical tools, learning continuously, and improving one commit at a time.</sub>
-</p>
+<div align="center">
+  <img src="./assets/wave-ascii.svg" width="100%" alt="Animated ASCII Wave Divider" />
+</div>
